@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تسجيل الدخول</title>
+
+    <style>
+        body {
+            background-color: #f0f4f1;
+            font-family: Arial;
+        }
+
+        section {
+            width: 450px;
+            background-color: #ffffff;
+            margin: 60px auto;
+            padding: 25px;
+            border-radius: 6px;
+            border: 1px solid #cfded5;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2f5d3a;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            color: #2f5d3a;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border: 1px solid #b7d1c1;
+        }
+
+        textarea {
+            height: 80px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 15px;
+            background-color: #2ecc71;
+            color: white;
+            border: none;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+<section>
+
+    <h2>تسجيل الدخول</h2>
+
+    <form>
+
+        <label>اسم المستخدم</label>
+        <input type="text" placeholder="أدخل اسم المستخدم">
+
+        <label>كلمة المرور</label>
+        <input type="password" placeholder="أدخل كلمة المرور">
+
+        <label>البريد الإلكتروني</label>
+        <input type="email" placeholder="example@email.com">
+
+        <label>رقم الهاتف</label>
+        <input type="text" placeholder="777777777">
+
+        <label>الدولة</label>
+        <select>
+            <option>اختر الدولة</option>
+            <option>اليمن</option>
+            <option>السعودية</option>
+            <option>مصر</option>
+            <option>أخرى</option>
+        </select>
+
+        <label>المحافظة</label>
+        <select>
+            <option>اختر المحافظة</option>
+            <option>صنعاء</option>
+            <option>ذمار</option>
+            <option>إب</option>
+            <option>تعز</option>
+            <option>عدن</option>
+        </select>
+
+        <label>الجنس</label>
+        <select>
+            <option>اختر الجنس</option>
+            <option>ذكر</option>
+            <option>أنثى</option>
+        </select>
+
+        <label>رأي المستخدم</label>
+        <textarea placeholder="اكتب رأيك هنا"></textarea>
+
+        <button type="submit">تسجيل الدخول</button>
+
+    </form>
+
+</section>
+
+</body>
+</html>
